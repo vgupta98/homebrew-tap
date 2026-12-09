@@ -1,8 +1,8 @@
 class QuietNotetaker < Formula
   desc "Record, transcribe and write up your meetings, all on your own Mac"
   homepage "https://github.com/vgupta98/quiet-notetaker"
-  url "https://github.com/vgupta98/quiet-notetaker/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "5a21d02543acbfcb825287486acca644ed74c51ba55d734d485140b2fe1edf09"
+  url "https://github.com/vgupta98/quiet-notetaker/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "8c174c78115c8861a46367023490c95e2c97c422d6ea7e4b71c1ae5f50723f21"
   license "MIT"
   head "https://github.com/vgupta98/quiet-notetaker.git", branch: "main"
 
