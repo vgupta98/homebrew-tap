@@ -1,8 +1,8 @@
 class QuietNotetaker < Formula
   desc "Record, transcribe and write up your meetings, all on your own Mac"
   homepage "https://github.com/vgupta98/quiet-notetaker"
-  url "https://github.com/vgupta98/quiet-notetaker/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "70ee6d74a8f72ceecb89b8bfa1bbec233fe48ece6db774c6e7774085882926bf"
+  url "https://github.com/vgupta98/quiet-notetaker/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "5a21d02543acbfcb825287486acca644ed74c51ba55d734d485140b2fe1edf09"
   license "MIT"
   head "https://github.com/vgupta98/quiet-notetaker.git", branch: "main"
 
@@ -15,7 +15,7 @@ class QuietNotetaker < Formula
   # ScreenCaptureKit's microphone capture and the per-process Core Audio calls
   # both need a recent macOS. The Swift targets build for 15.0.
   depends_on macos: :sequoia
-  depends_on "whisper-cpp"
+  depends_on "whisper.cpp"
 
   def install
     system "make", "build"
