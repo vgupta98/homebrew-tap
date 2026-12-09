@@ -15,7 +15,7 @@ class QuietNotetaker < Formula
   # ScreenCaptureKit's microphone capture and the per-process Core Audio calls
   # both need a recent macOS. The Swift targets build for 15.0.
   depends_on macos: :sequoia
-  depends_on "whisper-cpp"
+  depends_on "whisper.cpp"
 
   def install
     system "make", "build"
